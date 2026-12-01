@@ -98,3 +98,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Tenali Raman|comeuppance] A greedy miser charges rent for rainwater; how will Tenali Raman trick him into paying for royal flood damage?
 [classic|Vikram-Betaal|riddle] A father marries a daughter and his son marries her mother, following their footprints by mistake. Betaal asks Vikram how their children will be related, and for the first time Vikram has no answer.
 [classic|Akbar-Birbal|trick] Akbar orders Birbal to bring ox's milk; Birbal's daughter comes to court saying her father is busy giving birth, and Akbar realises his own order was impossible.
+[classic|Tenali Raman|test_of_wits] A proud scholar challenges the court to debate; Tenali arrives with a bundle he calls "Tilakashta Mahisha Bandhanam" and asks the scholar to explain a book that is really sesame sticks tied with buffalo rope.
