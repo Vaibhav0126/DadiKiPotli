@@ -99,3 +99,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [classic|Vikram-Betaal|riddle] A father marries a daughter and his son marries her mother, following their footprints by mistake. Betaal asks Vikram how their children will be related, and for the first time Vikram has no answer.
 [classic|Akbar-Birbal|trick] Akbar orders Birbal to bring ox's milk; Birbal's daughter comes to court saying her father is busy giving birth, and Akbar realises his own order was impossible.
 [classic|Tenali Raman|test_of_wits] A proud scholar challenges the court to debate; Tenali arrives with a bundle he calls "Tilakashta Mahisha Bandhanam" and asks the scholar to explain a book that is really sesame sticks tied with buffalo rope.
+[new|Akbar-Birbal|comeuppance] How will Birbal trick a greedy courtier, who claims ownership of whatever touches his coat, into catching a wild beehive?
