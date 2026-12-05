@@ -102,3 +102,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Akbar-Birbal|comeuppance] How will Birbal trick a greedy courtier, who claims ownership of whatever touches his coat, into catching a wild beehive?
 [new|Tenali Raman|rescue] Locked in a shed with loose vipers, how will Tenali Raman trick his captors into opening the door?
 [classic|Akbar-Birbal|trick] Birbal tells suspects that a magic donkey in a dark tent will bray when the thief pulls its tail; only the thief comes out with clean hands, because the tail was covered in soot.
+[new|Vikram-Betaal|rescue] Locked inside a pitch-black, rapidly filling grain silo, how will a young weaver escape before suffocating under wheat?
