@@ -105,3 +105,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Vikram-Betaal|rescue] Locked inside a pitch-black, rapidly filling grain silo, how will a young weaver escape before suffocating under wheat?
 [classic|Akbar-Birbal|test_of_wits] Akbar draws a line and asks his courtiers to make it shorter without touching it; Birbal simply draws a longer line beside it.
 [new|Vikram-Betaal|trick] How will King Vikram trick a corrupt merchant using rigged scales into surrendering his grain warehouse to starving villagers?
+[new|Tenali Raman|riddle] To save the king's drowning elephant before high tide, how will Tenali Raman decode a submerged cave riddle?
