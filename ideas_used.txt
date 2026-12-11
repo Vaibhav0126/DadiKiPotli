@@ -107,3 +107,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Vikram-Betaal|trick] How will King Vikram trick a corrupt merchant using rigged scales into surrendering his grain warehouse to starving villagers?
 [new|Tenali Raman|riddle] To save the king's drowning elephant before high tide, how will Tenali Raman decode a submerged cave riddle?
 [classic|Akbar-Birbal|comeuppance] A jealous barber convinces Akbar to send Birbal to heaven through a funeral pyre; Birbal escapes through a tunnel and returns saying the ancestors urgently need a barber.
+[new|Vikram-Betaal|rescue] Trapped inside a sunken river temple as the waters rise, how will King Vikram escape without dropping the sleeping Betaal?
