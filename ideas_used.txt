@@ -109,3 +109,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [classic|Akbar-Birbal|comeuppance] A jealous barber convinces Akbar to send Birbal to heaven through a funeral pyre; Birbal escapes through a tunnel and returns saying the ancestors urgently need a barber.
 [new|Vikram-Betaal|rescue] Trapped inside a sunken river temple as the waters rise, how will King Vikram escape without dropping the sleeping Betaal?
 [new|Akbar-Birbal|comeuppance] A greedy sweet-seller charges villagers for smelling his treats; how will Birbal trick him into paying for horse manure?
+[new|Vikram-Betaal|test_of_wits] To prevent war, how will King Vikram outwit a tyrant who demands he weigh a burning flame by sunset?
