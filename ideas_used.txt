@@ -111,3 +111,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Akbar-Birbal|comeuppance] A greedy sweet-seller charges villagers for smelling his treats; how will Birbal trick him into paying for horse manure?
 [new|Vikram-Betaal|test_of_wits] To prevent war, how will King Vikram outwit a tyrant who demands he weigh a burning flame by sunset?
 [new|Tenali Raman|comeuppance] How will Tenali Raman trick a greedy miser who charges for breeze into manually fanning the sweltering city?
+[new|Vikram-Betaal|riddle] To cure his poisoned son before midnight, how will King Vikram decode a riddle played on a stringless harp?
