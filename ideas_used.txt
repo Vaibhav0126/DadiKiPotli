@@ -112,3 +112,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Vikram-Betaal|test_of_wits] To prevent war, how will King Vikram outwit a tyrant who demands he weigh a burning flame by sunset?
 [new|Tenali Raman|comeuppance] How will Tenali Raman trick a greedy miser who charges for breeze into manually fanning the sweltering city?
 [new|Vikram-Betaal|riddle] To cure his poisoned son before midnight, how will King Vikram decode a riddle played on a stringless harp?
+[classic|Akbar-Birbal|rescue] A poor man stands all night in a freezing lake for a reward, Akbar refuses because he saw a distant palace lamp, and Birbal proves the point by "cooking" khichdi with the pot hung far above the fire.
