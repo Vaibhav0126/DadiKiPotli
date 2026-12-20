@@ -116,3 +116,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [classic|Vikram-Betaal|riddle] A husband and a brother behead themselves at a Durga temple; the grieving woman reattaches the heads to the wrong bodies. Betaal asks Vikram which man is now her husband.
 [new|Akbar-Birbal|test_of_wits] To prevent war with a rival empire, how will Birbal fulfill their king's demand for a jar of sunlight?
 [new|Vikram-Betaal|rescue] Trapped inside a collapsing cavern, how will King Vikram use Betaal's weightless shadow to pull them both to safety?
+[new|Akbar-Birbal|test_of_wits] To prevent an invasion, how will Birbal fulfill a rival king's demand for a mirror that reflects tomorrow?
