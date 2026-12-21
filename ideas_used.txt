@@ -117,3 +117,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Akbar-Birbal|test_of_wits] To prevent war with a rival empire, how will Birbal fulfill their king's demand for a jar of sunlight?
 [new|Vikram-Betaal|rescue] Trapped inside a collapsing cavern, how will King Vikram use Betaal's weightless shadow to pull them both to safety?
 [new|Akbar-Birbal|test_of_wits] To prevent an invasion, how will Birbal fulfill a rival king's demand for a mirror that reflects tomorrow?
+[new|Vikram-Betaal|riddle] To save a poisoned prince before moonrise, how will King Vikram solve Betaal's puzzle hidden within a silent bell?
