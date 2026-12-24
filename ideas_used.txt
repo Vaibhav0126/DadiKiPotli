@@ -120,3 +120,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Vikram-Betaal|riddle] To save a poisoned prince before moonrise, how will King Vikram solve Betaal's puzzle hidden within a silent bell?
 [new|Akbar-Birbal|rescue] Locked inside a burning royal fireworks storehouse, how will Birbal trick the guard outside into opening the door?
 [new|Tenali Raman|test_of_wits] To avert war, how will Tenali Raman fulfill a rival sultan's impossible demand for a statue carved of smoke?
+[new|Vikram-Betaal|trick] How will King Vikram trick a cheat selling fake invisibility potions into walking naked through the crowded city square?
