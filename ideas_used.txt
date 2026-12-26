@@ -122,3 +122,4 @@ Betaal asks Vikram if an astrologer who lied about an eclipse to prevent war com
 [new|Tenali Raman|test_of_wits] To avert war, how will Tenali Raman fulfill a rival sultan's impossible demand for a statue carved of smoke?
 [new|Vikram-Betaal|trick] How will King Vikram trick a cheat selling fake invisibility potions into walking naked through the crowded city square?
 [classic|Akbar-Birbal|test_of_wits] Akbar asks Birbal to find the four biggest fools, and Birbal brings two strangers, then points at Akbar and himself for wasting a day on the search.
+[new|Vikram-Betaal|riddle] To save his blinded army before sunrise, how will King Vikram solve a riddle etched on a melting ice crown?
